@@ -1,0 +1,10 @@
+* remoto origin
+  URL  para obtener: /home/nacho/servidor-remoto
+  URL para empujar: /home/nacho/servidor-remoto
+  Rama HEAD: master
+  Rama remota:
+    master rastreada
+  Rama local configurada para 'git pull':
+    master fusiona con remoto master
+  Referencia local configurada para 'git push':
+    master publica a master (actualizado)
